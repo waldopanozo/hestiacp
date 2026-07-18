@@ -51,3 +51,6 @@ npm-debug.log
 
 # optional eslint cache
 .eslintcache
+
+# Graphify — caché local regenerable; NO versionar (usar ~/.graphify/)
+graphify-out/

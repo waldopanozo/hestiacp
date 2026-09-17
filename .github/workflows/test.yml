@@ -1,10 +1,8 @@
 name: Test
 
 on:
-  pull_request:
-  push:
-    branches:
-      - main
+  # Solo manual: evita consumo del cupo gratuito de GitHub Actions.
+  workflow_dispatch:
 
 jobs:
   docs:
@@ -12,10 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
 
       - name: Setup Node
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v4
         with:
           node-version: "lts/*"
 
